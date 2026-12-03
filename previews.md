@@ -9,7 +9,7 @@ permalink: /previews/
         <div class='inner-grid'>
             <div class='spacer'></div>
             <div class='title'>{% if entry.twitterCardTitle %}{{ entry.twitterCardTitle}}{% else %}{{ entry.title}}{% endif %}</div>
-            <div class='footer'> Mikkel Hansen</div>
+            <div class='footer'>{{ site.title }}</div>
         </div>
     </div>
 {% endfor %}

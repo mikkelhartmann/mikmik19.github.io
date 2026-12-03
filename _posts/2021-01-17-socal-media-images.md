@@ -68,7 +68,7 @@ The variables can be used together with Liquid to create templates. Below I've u
     <div class='inner-grid'>
       <div class='graphic'></div>
         <div class='title'>{{ entry.title}}</div>
-        <div class='footer'> {{loop.index}} Mikkel Hansen</div>
+        <div class='footer'> {{loop.index}} {{ site.title }}</div>
       </div>
     <div class='twitterMeta'>
       <div class='title'>{{entry.title }}</div>
@@ -87,7 +87,7 @@ The code above produces the grid of twitter-card lookalies I show below:
         <div class='inner-grid'>
             <div class='graphic'></div>
             <div class='title'>{{ entry.title}}</div>
-            <div class='footer'> {{loop.index}} Mikkel Hansen</div>
+            <div class='footer'> {{loop.index}} {{ site.title }}</div>
         </div>
         <div class='twitterMeta'>
             <div class='title'>{{entry.title }}</div>

@@ -9,7 +9,7 @@ permalink: /cv/
 
 # About
 
-I'm Mikkel Hansen, an experienced Data Scientist. I have a strong background in mathematics and physics.
+I'm {{ site.title }}, an experienced Data Scientist. I have a strong background in mathematics and physics.
 
 # Work Experience
 
